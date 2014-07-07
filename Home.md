@@ -1,7 +1,8 @@
 # InternshipInventory Wiki!
 
 ## Postgresql Setup
-`sudo yum install postgresql-contrib
+```
+sudo yum install postgresql-contrib
 sudo service postgresql restart
 psql -d YOUR_DATABASE -f /usr/share/pgsql/contrib/fuzzystrmatch.sql
-`
+```
