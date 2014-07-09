@@ -1,6 +1,13 @@
-# InternshipInventory Wiki!
 
-## Postgresql Setup
+# Setup
+
+## phpWebsite
+
+## Internship Inventory
+
+## Themes
+
+## Extra Postgresql Setup
 ```
 sudo yum install postgresql-contrib
 sudo service postgresql restart
