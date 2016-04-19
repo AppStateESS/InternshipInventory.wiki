@@ -55,3 +55,13 @@ intern=# create extension fuzzystrmatch;
 
 ## Install the Internship Inventory Module into phpWebsite
 Finally, in your web browser, go to the phpWebsite control panel. Then access the Boost module and on the 'Other Modules' tab, click the install link next to Internship Inventory to install the module into phpWebsite.
+
+Then copy the Internship Inventory's sample configuration file into phpWebsite's `inc` directory.
+If it doesn't exist, create the `inc` directory in phpWebsite's base directory:
+```
+$ mkdir inc
+```
+Copy the configuration file:
+```
+$ cp mod/intern/inc/intern_defines.php ./inc/
+```
