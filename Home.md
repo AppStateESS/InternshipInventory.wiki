@@ -1,10 +1,45 @@
-# Setup
+# How to Install Internship Inventory
 
+From scratch, here's the steps to install Internship Inventory
 ## phpWebsite
+First, [install phpWebsite](https://github.com/AppStateESS/phpwebsite). Internship Inventory is a module (one of many others) for the phpWebsite Content Management System.
+
+```$ git clone https://github.com/AppStateESS/phpwebsite.git phpwebsite```
+
+In your web browser, visit phpWebsite's index.html to start the installation process. Follow its steps to configure the database (must be a Postgresql database, not MySQL) and create an administrative user.
+
+### Themes
+Download any custom themes for phpWebsite that you may need and place them in the `phpwebsite/themes/` directory.
 
 ## Internship Inventory
+Clone Internship Inventory into phpWebsite's module directory.
+```
+$ cd phpwebsite/mod/
+$ git clone https://github.com/AppStateESS/InternshipInventory.git intern
+```
 
-## Themes
+### Extra Dependencies
+There are several external dependencies that need to be installed. Change to the Internship Inventory module's directory to install them.
+
+```
+$ cd intern
+```
+
+[Download Composer](https://getcomposer.org/download/) and use it to install dependencies:
+```
+$ php composer.phar install
+```
+
+Make sure you have [NodeJS installed](https://nodejs.org/en/download/), and use NPM to install javascript dependencies:
+```
+$ npm install
+```
+
+[Install Bower via NPM](http://bower.io/#install-bower), and install Bower dependencies:
+```
+$ npm install -g bower
+$ bower install
+```
 
 ## Extra Postgresql Setup
 The fuzzy searching features require the [`fuzzystrmatch`](http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html) module for postgresql.
@@ -17,3 +52,6 @@ Then, on the Postges console:
 ```
 intern=# create extension fuzzystrmatch;
 ```
+
+## Install the Internship Inventory Module into phpWebsite
+Finally, in your web browser, go to the phpWebsite control panel. Then access the Boost module and on the 'Other Modules' tab, click the install link next to Internship Inventory to install the module into phpWebsite.
