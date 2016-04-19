@@ -9,7 +9,7 @@ First, [install phpWebsite](https://github.com/AppStateESS/phpwebsite). Internsh
 In your web browser, visit phpWebsite's index.html to start the installation process. Follow its steps to configure the database (must be a Postgresql database, not MySQL) and create an administrative user.
 
 ### Themes
-Download any custom themes for phpWebsite that you may need and place them in the `phpwebsite/themes/` directory.
+Download any custom themes for phpWebsite that you may need and place them in the `phpwebsite/themes/` directory. Set this theme as the active theme from the Layout module's themes tab inside phpWebsite's Control Panel.
 
 ## Internship Inventory
 Clone Internship Inventory into phpWebsite's module directory.
