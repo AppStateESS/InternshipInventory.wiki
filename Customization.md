@@ -11,6 +11,17 @@ The primary domain name (its web address or URL) is configurable through code ch
 ### Semesters / Terms
 The default set of semesters are labelled: `Spring YYYY`, `Summer 1 YYYY`, `Summer 2 YYYY`, `Fall YYYY` (where YYYY is replaced with the four-digit year). These are stored in the `intern_term` table, and can be easily re-named. Adding additional terms is possible, but updates to the logic in `/class/Term.php` will be necessary to handle creating the terms in the correct order at the correct times of the year.
 
+### Student Information
+The student information system is pluggable. Currently, Internship Inventory supports querying a SOAP web service (which we connect to our Banner database), or querying a table in the Internship Inventory's database.
+
+#### SOAP Web Service
+If your school is also a Banner customer, we're happy to share our SOAP back-end. However, we do not publicly share that code (it's a separate project). Please inquire with us for access to our Web Service code (it may require further customization to fit your Banner environment).
+
+#### Local Database Student Table
+We plan on moving to a REST-based web service in the near future.
+
+The local database table option allows you to populate the table in any way you'd like, including nightly data exports/imports. You would need to supply an external script to write student data to the table. This is the simplest and most self-contained option.
+
 ### PDF Contract Overlay
 The internship contract PDF is customizable. Currently, you'll need to place your PDF file in /pdf directory, and modify InternshipContractPdfView.php to point to your document. The field locations ([x,y]-coordinates) are also located in this file.
 
