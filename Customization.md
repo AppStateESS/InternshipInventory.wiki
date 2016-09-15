@@ -9,7 +9,7 @@ The phpWebsite content management system supports local (stand-alone) accounts, 
 The primary domain name (its web address or URL) is configurable through code changes. This is used for the "From" address when Internship Inventory sends emails. Making this configurable through a settings UI is on our TODO list.
 
 ### Semesters / Terms
-The default set of semesters are labelled: `Spring YYYY`, `Summer 1 YYYY`, `Summer 2 YYYY`, `Fall YYYY` (where YYYY is replaced with the four-digit year). These are stored in the `intern_term` table, and can be easily re-named. Adding additional terms is possible, but updates to the logic in `/cass/Term.php` will be necessary to handle creating the terms in the correct order at the correct times of the year.
+The default set of semesters are labelled: `Spring YYYY`, `Summer 1 YYYY`, `Summer 2 YYYY`, `Fall YYYY` (where YYYY is replaced with the four-digit year). These are stored in the `intern_term` table, and can be easily re-named. Adding additional terms is possible, but updates to the logic in `/class/Term.php` will be necessary to handle creating the terms in the correct order at the correct times of the year.
 
 ### PDF Contract Overlay
 The internship contract PDF is customizable. Currently, you'll need to place your PDF file in /pdf directory, and modify InternshipContractPdfView.php to point to your document. The field locations ([x,y]-coordinates) are also located in this file.
