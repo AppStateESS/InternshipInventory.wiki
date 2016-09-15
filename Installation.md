@@ -1,12 +1,25 @@
 # How to Install Internship Inventory
 
-From scratch, here's the steps to install Internship Inventory
+From scratch, here's the steps to install Internship Inventory. This guide assumes you know the basics of Linux system administration and the basics of how to install and configure the PostgresQL database server.
+
+## System Requirements
+
+### Web Server with PHP
+You'll need a web server running Apache (version 2.0+) and PHP (5.3.3+). We recommend using the Red Hat Enterprise Linux Operating System, but Fedora or CentOS will work too. We develop, test, and run our production systems in a Linux environment, so we _strongly_ recommend you do as well. We will take contributions/patches for Windows, but we don't officially support Windows (nor do we test hosting on Windows). (Just use Linux, it will be easier.)
+
+You'll need to be sure the following packages are installed:
+* httpd
+* php
+* postgresql-server
+* postgresql-contrib
+* php-pgsql
+
 ## phpWebsite
 First, [install phpWebsite](https://github.com/AppStateESS/phpwebsite). Internship Inventory is a module (one of many others) for the phpWebsite Content Management System.
 
 ```$ git clone https://github.com/AppStateESS/phpwebsite.git phpwebsite```
 
-In your web browser, visit phpWebsite's index.html to start the installation process. Follow its steps to configure the database (must be a Postgresql database, not MySQL) and create an administrative user.
+Create an empty database in Postgres, and a corresponding user account. Then, in your web browser, visit phpWebsite's index.html to start the installation process. Follow its steps to add the database settings (must be a Postgresql database, not MySQL) and create an administrative phpWebsite user.
 
 ### Themes
 Download any custom themes for phpWebsite that you may need and place them in the `phpwebsite/themes/` directory. Set this theme as the active theme from the Layout module's themes tab inside phpWebsite's Control Panel.
