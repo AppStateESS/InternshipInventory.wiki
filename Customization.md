@@ -11,6 +11,9 @@ The primary domain name (its web address or URL) is configurable through code ch
 ### Semesters / Terms
 The default set of semesters are labelled: `Spring YYYY`, `Summer 1 YYYY`, `Summer 2 YYYY`, `Fall YYYY` (where YYYY is replaced with the four-digit year). These are stored in the `intern_term` table, and can be easily re-named. Adding additional terms is possible, but updates to the logic in `/class/Term.php` will be necessary to handle creating the terms in the correct order at the correct times of the year.
 
+### Departments / Majors / Programs
+// TODO
+
 ### Student Information
 The student information system is pluggable. Currently, Internship Inventory supports querying a SOAP web service (which we connect to our Banner database), or querying a table in the Internship Inventory's database.
 
