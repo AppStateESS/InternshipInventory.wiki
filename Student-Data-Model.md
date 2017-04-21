@@ -11,7 +11,7 @@ Our student data model fields are listed below. This data is encapsulated by the
 * preferredName - Preferred first name, populated if different from first name. String
 * brithDate  - String Format: 4/16/1996
 * gender - 'M' or 'F'
-* confidential - Empty if false, non-empty if student has set their confidentiality flag with the Registrar. Treat their data with extra care. Don't discuss 
+* confidential - 'Y' if confidentiality flag has been set with the Registrar, 'N' otherwise. The flag being set indicates that the student's data should be treated their data with extra care. Do not discuss nor confirm the student's existence over the phone.
 
 **Academic Info**
 * campus - String. 'main_campus' or 'distance_ed'
