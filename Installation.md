@@ -48,12 +48,6 @@ Make sure you have [NodeJS installed](https://nodejs.org/en/download/), and use 
 $ npm install
 ```
 
-[Install Bower via NPM](http://bower.io/#install-bower), and install Bower dependencies:
-```
-$ npm install -g bower
-$ bower install
-```
-
 ## Extra Postgresql Setup
 The fuzzy searching features require the [`fuzzystrmatch`](http://www.postgresql.org/docs/9.1/static/fuzzystrmatch.html) module for postgresql.
 ```
