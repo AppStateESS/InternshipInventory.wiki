@@ -5,7 +5,7 @@ From scratch, here's the steps to install Internship Inventory. This guide assum
 ## System Requirements
 
 ### Web Server with PHP
-You'll need a web server running Apache (version 2.0+) and PHP (5.3.3+). We recommend using the Red Hat Enterprise Linux Operating System, but Fedora or CentOS will work too. We develop, test, and run our production systems in a Linux environment, so we _strongly_ recommend you do as well. We will take contributions/patches for Windows, but we don't officially support Windows (nor do we test hosting on Windows). (Just use Linux, it will be easier.)
+You'll need a web server running Apache (version 2.0+) and PHP (7.0.10+). We recommend using Red Hat Enterprise Linux 7, but Fedora/CentOS will work too. We develop, test, and run our production systems in a Linux environment, so we _strongly_ recommend you do as well. We will take contributions/patches for Windows, but we don't officially support Windows (nor do we test hosting on Windows). (Just use Linux, it will be easier.)
 
 You'll need to be sure the following packages are installed:
 * httpd
