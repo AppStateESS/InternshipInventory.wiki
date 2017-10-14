@@ -13,6 +13,8 @@ You'll need to be sure the following packages are installed:
 * postgresql-server
 * postgresql-contrib
 * php-pgsql
+* php-xml
+* php-mbstring
 
 ## phpWebsite
 First, [install phpWebsite](https://github.com/AppStateESS/phpwebsite). Internship Inventory is a module (one of many others) for the phpWebsite Content Management System.
