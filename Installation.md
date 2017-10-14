@@ -45,9 +45,17 @@ $ cd intern
 $ php composer.phar install
 ```
 
+#### Build the Javascript
+If you're using a clone directly from GitHub (i.e. a development environment), you'll need to use Webpack to compile/minify/bundle the javascript files. For production, we recommend using a .tar.gz bundle that's built by a Continuous Integration pipeline (such as Travis-ci), which comes with pre-built javascript bundles.
+
 Make sure you have [NodeJS installed](https://nodejs.org/en/download/), and use NPM to install javascript dependencies:
 ```
 $ npm install
+```
+
+Run the Javascript build script:
+```
+$ npm run build
 ```
 
 ## Extra Postgresql Setup
