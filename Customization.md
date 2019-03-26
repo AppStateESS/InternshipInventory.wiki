@@ -9,10 +9,10 @@ The phpWebsite content management system supports local (stand-alone) accounts, 
 The primary domain name (its web address or URL) is configurable through code changes. This is used for the "From" address when Internship Inventory sends emails. Making this configurable through a settings UI is on our TODO list.
 
 ### Semesters / Terms
-The default set of semesters are labelled: `Spring YYYY`, `Summer 1 YYYY`, `Summer 2 YYYY`, `Fall YYYY` (where YYYY is replaced with the four-digit year). These are stored in the `intern_term` table, and can be easily re-named. Adding additional terms is possible, but updates to the logic in `/class/Term.php` will be necessary to handle creating the terms in the correct order at the correct times of the year.
+The default set of semesters are labeled: `Spring YYYY`, `Summer 1 YYYY`, `Summer 2 YYYY`, `Fall YYYY` (where YYYY is replaced with the four-digit year). These are stored in the `intern_term` table, and can be easily re-named. Adding additional terms is possible, but updates to the logic in `/class/Term.php` will be necessary to handle creating the terms in the correct order at the correct times of the year.
 
-### Departments / Majors / Programs
-// TODO
+### Departments / Courses / Majors
+The departments and courses are manually added by an administrator. The list of majors is obtained through a SOAP web service and keyed on the major's name to avoid duplicates.
 
 ### Student Information
 The student information system is pluggable. Currently, Internship Inventory supports querying a SOAP web service (which we connect to our Banner database), or querying a table in the Internship Inventory's database.
