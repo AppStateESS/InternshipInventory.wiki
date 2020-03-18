@@ -25,11 +25,3 @@ Our student data model fields are listed below. This data is encapsulated by the
 * isStudent - Integer. 1 if the student is currently an enrolled student (NB: Also includes faculty/staff who are taking classes). 0 otherwise
 
 These flags are not mutually exclusive. We usually expect at least one of them to be true, but both can also be true concurrently.
-
-**Contact Info**
-* phone - String
-* address - String
-* address2 - String
-* city - String
-* state - String
-* zip - String
